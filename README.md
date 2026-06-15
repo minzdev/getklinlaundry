@@ -1,4 +1,5 @@
 # 🧺 Getklin Laundry Express - Dokumentasi Web Resmi
+<img width="1335" height="634" alt="image" src="https://github.com/user-attachments/assets/dcfc2e8c-0459-46c2-81da-08d6b9fc3cc7" />
 
 Selamat datang di repositori dokumentasi untuk Landing Page **Getklin Laundry Express** — platform web modern, responsif, dan interaktif yang dirancang untuk memperkenalkan layanan laundry premium dengan tagline *"Laundry Bersih, Hidup Lebih Ringan"*.
 
