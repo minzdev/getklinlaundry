@@ -188,6 +188,3 @@ Website ini dirancang dengan memperhatikan praktik terbaik SEO:
 
 ---
 
-## 📄 Lisensi
-
-Proyek ini dilindungi di bawah lisensi komersial/pribadi pemilik Getklin Laundry. Semua hak cipta atas logo dan konten dilindungi undang-undang.
